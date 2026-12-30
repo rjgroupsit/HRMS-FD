@@ -29,7 +29,7 @@ interface SidebarProps {
 const menuItems = [
   {
     name: "Dashboard",
-    href: "/dashboard",
+    href: "/MD/dashboard",
     icon: LayoutDashboard,
   },
   {

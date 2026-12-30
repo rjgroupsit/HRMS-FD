@@ -90,7 +90,7 @@ async function handleLoginSubmit(
       staticUser.access_token
     );
 
-    router.push("/dashboard");
+    router.push("/MD/dashboard");
   } else {
     setStatusMessage("Invalid email or password.");
   }
